@@ -23,7 +23,7 @@ Gosto de entender problemas reais, analisar dados com profundidade e transformar
 
 
 ---
-## 🚀 Projetos
+### 🚀 Projetos
 <table>
   <tr>
     <!-- CARD 1 -->
